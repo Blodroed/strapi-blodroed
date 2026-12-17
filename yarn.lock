@@ -2853,46 +2853,6 @@
     lodash "4.18.1"
     semver "7.7.4"
 
-"@strapi/design-system@2.3.1":
-  version "2.3.1"
-  resolved "https://registry.yarnpkg.com/@strapi/design-system/-/design-system-2.3.1.tgz#c4dc93b371953e5c92e0233fb06a819c8bc81576"
-  integrity sha512-mbO9m9A57IQYUJ3lzJbBot/sGRnwG2wSuUbpN2H97DD+caJhTvOtHrA7FG5k44MkGqp7/sLgVYO3hj7o0TFnig==
-  dependencies:
-    "@base-ui/react" "1.7.0"
-    "@codemirror/lang-json" "6.0.1"
-    "@codemirror/state" "6.7.1"
-    "@codemirror/view" "6.43.0"
-    "@floating-ui/react-dom" "2.1.0"
-    "@internationalized/date" "3.5.4"
-    "@internationalized/number" "3.5.3"
-    "@radix-ui/react-accordion" "1.2.2"
-    "@radix-ui/react-alert-dialog" "1.1.5"
-    "@radix-ui/react-avatar" "1.1.2"
-    "@radix-ui/react-checkbox" "1.1.3"
-    "@radix-ui/react-context" "1.1.1"
-    "@radix-ui/react-dialog" "1.1.5"
-    "@radix-ui/react-dismissable-layer" "1.1.4"
-    "@radix-ui/react-dropdown-menu" "2.1.5"
-    "@radix-ui/react-focus-guards" "1.1.1"
-    "@radix-ui/react-focus-scope" "1.1.1"
-    "@radix-ui/react-popover" "1.1.5"
-    "@radix-ui/react-progress" "1.1.1"
-    "@radix-ui/react-radio-group" "1.2.2"
-    "@radix-ui/react-scroll-area" "1.2.2"
-    "@radix-ui/react-switch" "1.1.2"
-    "@radix-ui/react-tabs" "1.1.2"
-    "@radix-ui/react-tooltip" "1.1.7"
-    "@radix-ui/react-use-callback-ref" "1.1.0"
-    "@strapi/ui-primitives" "2.3.1"
-    "@tanstack/react-virtual" "^3.10.8"
-    "@uiw/react-codemirror" "4.22.2"
-    class-variance-authority "0.7.1"
-    clsx "2.1.1"
-    lodash "4.18.1"
-    react-remove-scroll "2.5.10"
-    tailwind-merge "3.6.0"
-    tailwindcss "4.3.3"
-
 "@strapi/design-system@2.5.0":
   version "2.5.0"
   resolved "https://registry.yarnpkg.com/@strapi/design-system/-/design-system-2.5.0.tgz#9ab8e58ee731759658895ac9939b62cf1eee5e72"
@@ -2982,11 +2942,6 @@
     yup "0.32.9"
     zod "4.6.7"
 
-"@strapi/icons@2.3.1":
-  version "2.3.1"
-  resolved "https://registry.yarnpkg.com/@strapi/icons/-/icons-2.3.1.tgz#38bc5c793e93321eb8694fca545fffedc630b44b"
-  integrity sha512-eWzWcz2tdQyuZgub9XFq0IKAXmlUvJ/OIPOtNePaKMdkM1K3dOxm0ZbNATkb4bRag0BeCBN9MT8e0rQM5LV0TA==
-
 "@strapi/icons@2.5.0":
   version "2.5.0"
   resolved "https://registry.yarnpkg.com/@strapi/icons/-/icons-2.5.0.tgz#2d64b26b59aeee6741261a808d007a77a82d77a7"
@@ -3021,14 +2976,14 @@
     qs "6.17.0"
     sift "16.0.1"
 
-"@strapi/plugin-users-permissions@5.63.0":
-  version "5.63.0"
-  resolved "https://registry.yarnpkg.com/@strapi/plugin-users-permissions/-/plugin-users-permissions-5.63.0.tgz#2b252fc8587f5414158092944cbcf06586f0176d"
-  integrity sha512-sIw6BVsZKXDt3C79LBBr8nnXHqwlFTgJjE6whFd29l2eg2opNyt6OswYIJp8cY0A+yOJGyxxvqVGUa6L8qlkFA==
+"@strapi/plugin-users-permissions@5.66.0":
+  version "5.66.0"
+  resolved "https://registry.yarnpkg.com/@strapi/plugin-users-permissions/-/plugin-users-permissions-5.66.0.tgz#80375c96b1547aef67095a12fd9a857d7841dfc5"
+  integrity sha512-udHWf6A0gjQlFnOQDRyGtoD2/UWCqHFx9fBgd76H3m0mwA3PMhsg+imGaGfvYHpavFBo+PBrCyayGxw4/V4UkQ==
   dependencies:
-    "@strapi/design-system" "2.3.1"
-    "@strapi/icons" "2.3.1"
-    "@strapi/utils" "5.63.0"
+    "@strapi/design-system" "2.5.0"
+    "@strapi/icons" "2.5.0"
+    "@strapi/utils" "5.66.0"
     bcryptjs "2.4.3"
     formik "2.4.9"
     immer "9.0.21"
@@ -3042,7 +2997,7 @@
     react-redux "8.1.3"
     url-join "4.0.1"
     yup "0.32.9"
-    zod "4.4.3"
+    zod "4.6.7"
 
 "@strapi/provider-email-sendmail@5.66.0":
   version "5.66.0"
@@ -3184,32 +3139,6 @@
     prettier "3.9.10"
     typescript "5.9.3"
 
-"@strapi/ui-primitives@2.3.1":
-  version "2.3.1"
-  resolved "https://registry.yarnpkg.com/@strapi/ui-primitives/-/ui-primitives-2.3.1.tgz#ae54c9a70b4b1ab87080831017629ae241b3f196"
-  integrity sha512-jBg2frocqSpPCjxMI8WJCFFMQGaMri3beUS6iX6eWN6POSsvodvDcKf1dgnQZrVaVohY9gCVHNNk7GRBOREcPg==
-  dependencies:
-    "@radix-ui/number" "1.1.0"
-    "@radix-ui/primitive" "1.1.1"
-    "@radix-ui/react-collection" "1.1.1"
-    "@radix-ui/react-compose-refs" "1.1.1"
-    "@radix-ui/react-context" "1.1.1"
-    "@radix-ui/react-direction" "1.1.0"
-    "@radix-ui/react-dismissable-layer" "1.1.4"
-    "@radix-ui/react-focus-guards" "1.1.1"
-    "@radix-ui/react-focus-scope" "1.1.1"
-    "@radix-ui/react-popper" "1.2.1"
-    "@radix-ui/react-portal" "1.1.3"
-    "@radix-ui/react-primitive" "2.0.1"
-    "@radix-ui/react-slot" "1.1.1"
-    "@radix-ui/react-use-controllable-state" "1.1.0"
-    "@radix-ui/react-use-layout-effect" "1.1.0"
-    "@radix-ui/react-use-previous" "1.1.0"
-    "@radix-ui/react-visually-hidden" "1.1.1"
-    "@tanstack/react-virtual" "^3.10.8"
-    aria-hidden "1.2.4"
-    react-remove-scroll "2.5.10"
-
 "@strapi/ui-primitives@2.5.0":
   version "2.5.0"
   resolved "https://registry.yarnpkg.com/@strapi/ui-primitives/-/ui-primitives-2.5.0.tgz#1fbc73dee1a0be607be1a34fbf7ee95bb213be3f"
@@ -3274,22 +3203,6 @@
     sharp "0.35.5"
     yup "0.32.9"
     zod "4.6.7"
-
-"@strapi/utils@5.63.0":
-  version "5.63.0"
-  resolved "https://registry.yarnpkg.com/@strapi/utils/-/utils-5.63.0.tgz#c5a75f89b5f5014aaeb2544a62510474dfdd4947"
-  integrity sha512-NaBL1UYsdyr+OXeat+MI6TZnC5HQS+Ab/vjioYePuXowgrElnpfEQhdlrIeb+n8L7De1+BjZWXqAtMeY37IQRw==
-  dependencies:
-    "@sindresorhus/slugify" "1.1.0"
-    date-fns "2.30.0"
-    execa "5.1.1"
-    http-errors "2.0.0"
-    lodash "4.18.1"
-    node-machine-id "1.1.12"
-    p-map "4.0.0"
-    preferred-pm "5.0.0"
-    yup "0.32.9"
-    zod "4.4.3"
 
 "@strapi/utils@5.66.0":
   version "5.66.0"
@@ -10701,11 +10614,6 @@ yup@0.32.9:
     nanoclone "^0.2.1"
     property-expr "^2.0.4"
     toposort "^2.0.2"
-
-zod@4.4.3:
-  version "4.4.3"
-  resolved "https://registry.yarnpkg.com/zod/-/zod-4.4.3.tgz#b680f172885d18bbebf21a834ea25e55a1bbf356"
-  integrity sha512-ytENFjIJFl2UwYglde2jchW2Hwm4GJFLDiSXWdTrJQBIN9Fcyp7n4DhxJEiWNAJMV1/BqWfW/kkg71UDcHJyTQ==
 
 zod@4.6.7, zod@^4.2.0:
   version "4.6.7"
